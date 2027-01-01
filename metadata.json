@@ -1,0 +1,6 @@
+{
+  "name": "Leorun",
+  "description": "Leorun is an elegant, streamlined storefront for Argentina, FC Barcelona, and Inter Miami match jerseys and football boots, featuring live kit customization and instant checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  /* Football Pitch Luxury Palette */
+  --color-canvas: #f4f6f4;
+  --color-surface: #ffffff;
+  --color-studio: #eaece9;
+  --color-ink: #0f1d17;
+  --color-muted: #4e5d56;
+  --color-hairline: #d6dcd7;
+
+  --color-pitch: #14533c;
+  --color-pitch-dark: #0e3d2c;
+  --color-pitch-soft: #e6efe9;
+  --color-gold: #c6a253;
+
+  --color-albiceleste: #4a90d9;
+  --color-blaugrana: #7d1d3c;
+  --color-miami: #d86290;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.ease-atelier {
+  transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+}
