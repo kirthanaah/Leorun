@@ -29,8 +29,8 @@ npm run preview
 ## Deploy to GitHub Pages
 
 1. Push this repository to GitHub (branch `main`).
-2. Open **Settings → Pages** in your GitHub repository.
-3. Under **Build and deployment → Source**, choose **GitHub Actions**.
-4. The workflow in `.github/workflows/deploy.yml` will build `dist/` and publish your storefront automatically.
+2. The workflow in `.github/workflows/deploy.yml` builds `dist/` and pushes it to the `gh-pages` branch automatically.
+3. Open **Settings → Pages** in your GitHub repository.
+4. Under **Build and deployment → Source**, choose **Deploy from a branch**, select **`gh-pages`** and **`/ (root)`**, and click **Save**.
 
 > See `PROMPT.md` for the refined Google AI Studio development prompt.
