@@ -34,6 +34,11 @@ jobs:
             npm install
           fi
 
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
       - name: Build production bundle
         run: npm run build
 
